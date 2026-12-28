@@ -29,10 +29,10 @@ An open-source Python package that covers an APT experiment from instrument cont
 
 [Documentation](https://pyccapt.readthedocs.io/en/latest/) · [PyPI](https://pypi.org/project/pyccapt/) · [Paper](https://doi.org/10.1002/jemt.70011)
 
-### MicroSegAPT: find microstructure in atom probe data with deep learning
+### [MicroSegAPT](https://github.com/mehrpad/MicroSegAPT): find microstructure in atom probe data with deep learning
 A compact point–voxel neural network that labels every ion in a 3D reconstruction, identifying precipitates, chemically ordered regions, solute clusters and phase boundaries. It works from ion positions and the mass spectrum alone, without a manually prepared range file or element list.
 
-[Paper (arXiv)](https://arxiv.org/abs/2612.37851) · Code release in preparation
+[Paper (arXiv)](https://arxiv.org/abs/2612.37851)
 
 ### [Literature Search for Language Models](https://github.com/mehrpad/MSEI_mcp_server): answer research questions from real papers
 A retrieval server that gives AI assistants access to a research group's publications, returning source passages, tables, figures and citations. Built on the Model Context Protocol (MCP) and the Qdrant vector database; the server code is public. In separate ongoing work, I adapt Qwen3-VL embedding and reranking models (2B and 8B) to materials science text and figures, using LoRA fine-tuning and knowledge distillation.
